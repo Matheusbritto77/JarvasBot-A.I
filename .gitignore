@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Build and Dist
+build/
+dist/
+*.spec
+publish/
+wrapper.zip
+
+# Config and History
+config.json
+history.json
+history_*.json
+
+# VS Code
+.vscode/
+
+# Project Specific
+*.log
+temp/

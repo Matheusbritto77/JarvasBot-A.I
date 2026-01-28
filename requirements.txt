@@ -1,0 +1,7 @@
+google-genai>=0.2.0
+requests
+html2text
+mcp
+ddgs
+customtkinter
+Pillow

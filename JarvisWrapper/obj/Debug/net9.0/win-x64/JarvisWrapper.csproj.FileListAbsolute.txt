@@ -1,0 +1,4 @@
+C:\Users\britto\Desktop\alfasever\Nova pasta (11)\jarviswrapper\obj\Debug\net9.0\win-x64\JarvisWrapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\britto\Desktop\alfasever\Nova pasta (11)\jarviswrapper\obj\Debug\net9.0\win-x64\JarvisWrapper.AssemblyInfoInputs.cache
+C:\Users\britto\Desktop\alfasever\Nova pasta (11)\jarviswrapper\obj\Debug\net9.0\win-x64\JarvisWrapper.AssemblyInfo.cs
+C:\Users\britto\Desktop\alfasever\Nova pasta (11)\jarviswrapper\obj\Debug\net9.0\win-x64\JarvisWrapper.csproj.CoreCompileInputs.cache
