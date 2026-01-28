@@ -187,7 +187,7 @@ class JarvisBrain:
         self.ui_callback = ui_callback
         self.status_callback = status_callback
         self.config = JarvisConfig.load()
-        api_key = self.config.get("api_key", "")
+        api_key = self.config.get("api_key")
         
         # Detectar SDK
         try:
